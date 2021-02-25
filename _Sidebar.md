@@ -1,6 +1,3 @@
- ## PhotoView Wiki- Home
- ### The Best Open Source Google Photos Alternative
-
 ### Ubuntu 20.04 Setup
 
 [MYSQL 8 Install](https://github.com/DevilsDesigns/photoview/wiki/Installing-MYSQL-8-on-Ubuntu-20.04)
