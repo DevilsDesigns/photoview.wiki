@@ -23,7 +23,7 @@
 
 6. Build the back-end
 
-`cd ./api && go build -v -o photoview .`
+` cd ./api && go build -v -o photoview . `
    
 7. Set config environment variables in .env file
     
