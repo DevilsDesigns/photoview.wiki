@@ -32,7 +32,8 @@
 `cp ./api/example.env ./api/.env`
 
     7.2 Change the following variables:
-        ```
+        
+```
         MYSQL_URL to point to your mysql server
         API_LISTEN_PORT to the port you want the server to run on
         Comment outAPI_ENDPOINT and UI_ENDPOINT they will not be used
@@ -43,6 +44,7 @@
 Your .env should look like below if you have followed the entire setup
 
 ```
+
 # Copy this file to .env
 
 PHOTOVIEW_DATABASE_DRIVER=mysql
