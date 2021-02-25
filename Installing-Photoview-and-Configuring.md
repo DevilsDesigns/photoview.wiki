@@ -1,5 +1,5 @@
 > # Installing Photoview and Configuring
-> ## Download the Repo
+> ## Download and Configuring the Repo
 
 1. Clone the repository
 
