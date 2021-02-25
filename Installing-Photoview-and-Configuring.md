@@ -27,11 +27,11 @@
    
 7. Set config environment variables in .env file
     
-    7.1 Copy the ./api/example.env to api/.env
+7.1 Copy the ./api/example.env to api/.env
 
 `cp ./api/example.env ./api/.env`
 
-    7.2 Change the following variables:
+7.2 Change the following variables:
         
 ```
         MYSQL_URL to point to your mysql server
