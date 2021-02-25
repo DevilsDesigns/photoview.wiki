@@ -10,7 +10,7 @@
 
 2. Installing Systemd Service
 
-`sudo nano /etc/systemd/system/photoview.service
+`sudo nano /etc/systemd/system/photoview.service`
 
 3. Paste below in the file we just opened to edit
 
