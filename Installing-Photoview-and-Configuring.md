@@ -43,8 +43,11 @@
 
 Your .env should look like below if you have followed the entire setup
 
+
 ```
 
+
+```
 # Copy this file to .env
 
 PHOTOVIEW_DATABASE_DRIVER=mysql
