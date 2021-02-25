@@ -19,7 +19,7 @@
    
 5. Copy the built web UI to the api directory:
 
-`cp -r ./ui/dist ./api/ui`
+` cp -r ./ui/dist ./api/ui `
 
 6. Build the back-end
 
