@@ -1,4 +1,4 @@
-> # Photoview Wiki! 
+> # PhotoView Wiki- Home
  ## The Best Open Source Google Photos Alternative
 
 ### Ubuntu 20.04 Setup
