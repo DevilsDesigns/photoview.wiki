@@ -19,7 +19,7 @@
    
 5. Copy the built web UI to the api directory:
 
-` cp -r ./ui/dist ./api/ui `
+`cp -r ./ui/dist ./api/ui`
 
 6. Build the back-end
 
@@ -29,9 +29,10 @@
     
     7.1 Copy the ./api/example.env to api/.env
 
-            `cp ./api/example.env ./api/.env`
+`cp ./api/example.env ./api/.env`
 
     7.2 Change the following variables:
+        ```
         MYSQL_URL to point to your mysql server
         API_LISTEN_PORT to the port you want the server to run on
         Comment outAPI_ENDPOINT and UI_ENDPOINT they will not be used
